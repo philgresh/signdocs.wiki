@@ -23,7 +23,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `contentfields` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
-+ `contentable_id` and `contentable_type` reference one of `sentinelblocks`, `comments`, `signatures`, or `textblocks`
++ `contentable_id` and `contentable_type` reference one of `sentinelblocks`, `signatures`, or `textblocks`
 + `assignee_id` reference `users` 
 + index on `assignee_id`
 + index on [`contentable_type`, `contentable_id`]
