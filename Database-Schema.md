@@ -10,6 +10,18 @@
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
+
+## `documents`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `owner_id`        | integer   | not null, indexed         |         
+| `file_id`         | integer   | not null, indexed, unique |
+| `file_id`         | array     | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on `owner_id`
   
 ## `contentfields` (polymorphic)
 | column name          | data type | details                        |
