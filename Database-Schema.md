@@ -17,13 +17,15 @@
 | `id`              | integer   | not null, primary key          |
 | `file_id`         | integer   | not null, indexed, foreign key |
 | `owner_id`        | integer   | not null, indexed, foreign key |  
-| `editors`         | array     |                                |
+| `editor_ids`      | array     | indexed, foreign key           |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `file_id` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
++ `owner_id` and `editor_ids` reference `users`
 + index on `owner_id`
 + index on `file_id, unique: true`
++ index on `editor_ids using 'gin'`
   
 ## `contentfields` (polymorphic)
 | column name          | data type | details                        |
