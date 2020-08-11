@@ -11,15 +11,15 @@ SignDocs allows users to digitally sign documents, create documents to send to o
   + Users can't use certain features without logging in
 
 ### 3. Document upload, storage, and download
-  + Logged in users can create docs
-  + Users can view a list docs
-  + Logged in users can edit existing docs
+  + Logged in users can create documents
+  + Users can view a list of documents that they have created
+  + Logged in users can edit existing documents
   + Logged out users/guests can view documents if owner allows 
   + Uses AWS S3
 
 ### 4. Signature creation and application to documents
-  + Logged in users can comment on docs
-  + The comment count is displayed at the head of each doc
+  + Logged in users can comment on documents
+  + The comment count is displayed at the head of each document
   + Uses http://pdfkit.org/
   + Uses http://szimek.github.io/signature_pad/
 
