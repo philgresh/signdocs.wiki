@@ -48,7 +48,7 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `body`            | string    | not null                       | 
-| `pub_key`         | string    | not null                       |            
+| `pub_key`         | string    |                                |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -61,7 +61,6 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `body`            | string    | not null                       | 
-| `bbox`            | json      | not null                       |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -75,7 +74,7 @@
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `type`            | string    | not null                       | 
 | `body`            | text      | not null                       | 
-| `styling`         | json      | not null                       | 
+| `styling`         | json      |                                | 
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
