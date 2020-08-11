@@ -13,21 +13,21 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
   
-## `comments`
+## `contentfields` (polymorphic)
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
-| `status`             | string    | not null                       |
-| `status`             | string    | not null                       |
-| `status`             | string    | not null                       |
-| `status`             | string    | not null                       |
+| `document_id`        | integer   | not null, indexed, foreign key |
+| `contentable_id`     | integer   | not null, indexed, foreign key |
+| `contentable_type`   | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
-+ index on `author_id`
++ `document_id` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
++ `contentable_id` and `contentable_type` reference one of `comments`, `signatures`, or `textblocks`
++ index on [`document_id`]
++ index on [`contentable_type`, `contentable_id`]
++ [Polymorphic associations](https://guides.rubyonrails.org/association_basics.html#polymorphic-associations) allow a model to belong to more than one other model, on a single association.
   
 ## `signatures`
 | column name       | data type | details                        |
@@ -40,4 +40,32 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ index on `[:user_id], unique: true`
++ index on `[user_id], unique: true`
+
+## `comments`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `body`            | string    | not null                       | 
+| `bbox`            | string    | not null                       |            
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `author_id` references `users`  
++ index on `[author_id]`
+
+## `textblock`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `type`            | string    | not null                       | 
+| `styling`         | string    | not null                       | 
+| `body`            | string    | not null                       | 
+| `bbox`            | string    | not null                       |            
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `author_id` references `users`  
++ index on `[author_id]`
