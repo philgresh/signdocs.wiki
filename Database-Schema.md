@@ -12,21 +12,24 @@
 + index on `session_token, unique: true`
 
 ## `documents`
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `owner_id`        | integer   | not null, indexed         |         
-| `file_id`         | integer   | not null, indexed, unique |
-| `file_id`         | array     | not null, indexed, unique |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `file_id`         | integer   | not null, indexed, foreign key |
+| `owner_id`        | integer   | not null, indexed, foreign key |  
+| `editors`         | array     |                                |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
++ `file_id` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
 + index on `owner_id`
++ index on `document_id, unique: true`
   
 ## `contentfields` (polymorphic)
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `document_id`        | integer   | not null, indexed, foreign key |
 | `contentable_id`     | integer   | not null, indexed, foreign key |
 | `contentable_type`   | integer   | not null, indexed, foreign key |
 | `assignee_id`        | integer   | not null, indexed, foreign key |
@@ -34,14 +37,14 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `contentfields` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
++ `document_id` references `documents`
 + `contentable_id` and `contentable_type` reference one of `sentinelblocks`, `signatures`, or `textblocks`
 + `assignee_id` reference `users` 
 + index on `assignee_id`
 + index on [`contentable_type`, `contentable_id`]
 + [Polymorphic associations](https://guides.rubyonrails.org/association_basics.html#polymorphic-associations) allow a model to belong to more than one other model, on a single association.
   
-## `sentinelblocks` (placeholder)
+## `sentinelblocks`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -52,7 +55,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ index on `[user_id]`
++ index on `user_id`
 
 ## `signatures`
 | column name       | data type | details                        |
@@ -65,7 +68,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ index on `[user_id], unique: true`
++ index on `user_id, unique: true`
 
 ## `textblocks`
 | column name       | data type | details                        |
@@ -79,4 +82,4 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ index on `[user_id]`
++ index on `user_id`
