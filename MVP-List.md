@@ -1,6 +1,6 @@
 ## Executive summary
 
-SignDocs allows users to digitally sign documents, create documents to send to others for signature, and track who has not yet signed. When signing a document sent by someone else, a user can create a digital representation of their signature using a selection of fonts, or try signing their own using a trackpad or mouse. When creating a document, users can upload a PDF or Word document and then drag and drop different types of fields onto the document for their signees to use (e.g. signature, date, name, address). They can then route the document directly to their signees' emails, who can use the platform to add their information.
+**SignDocs** allows users to digitally sign documents, send those documents to others for signature, and track who has not yet signed. A user can create a digital representation of their signature by either using a selection of fonts or by using a trackpad or mouse. Users can upload a PDF or Word document and then drag and drop different types of fields onto the document for their signees to fill out (e.g. signature, date, name, address). They can then route the document directly to their signees' email and track completion.
 
 ### 1. Hosting on Heroku
   + Live site
