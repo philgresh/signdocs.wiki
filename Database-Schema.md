@@ -26,6 +26,7 @@
 
 + `contentfields` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
 + `contentable_id` and `contentable_type` reference one of `comments`, `signatures`, or `textblocks`
++ `author_id` references `users` 
 + index on [`contentable_type`, `contentable_id`]
 + [Polymorphic associations](https://guides.rubyonrails.org/association_basics.html#polymorphic-associations) allow a model to belong to more than one other model, on a single association.
   
@@ -63,6 +64,19 @@
 | `type`            | string    | not null                       | 
 | `body`            | text      | not null                       | 
 | `styling`         | json      | not null                       | 
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `author_id` references `users`  
++ index on `[author_id]`
+
+## `sentinelblocks` (placeholder)
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `type`            | string    | not null                       | 
+| `placeholder`     | text      | not null                       | 
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
