@@ -27,7 +27,7 @@
 + index on `file_id, unique: true`
 + index on `editor_ids using 'gin'`
   
-## `contentfields` (polymorphic)
+## `content_fields` (polymorphic)
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -40,13 +40,13 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `document_id` references `documents`
-+ `contentable_id` and `contentable_type` reference one of `sentinelblocks`, `signatures`, or `textblocks`
++ `contentable_id` and `contentable_type` reference one of `sentinel_blocks`, `signature_blocks`, or `text_blocks`
 + `assignee_id` reference `users` 
 + index on `assignee_id`
 + index on [`contentable_type`, `contentable_id`]
 + [Polymorphic associations](https://guides.rubyonrails.org/association_basics.html#polymorphic-associations) allow a model to belong to more than one other model, on a single association.
   
-## `sentinelblocks`
+## `sentinel_blocks`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -59,20 +59,21 @@
 + `user_id` references `users`  
 + index on `user_id`
 
-## `signatures`
+## `signature_blocks`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `body`            | string    | not null                       | 
-| `pub_key`         | string    |                                |            
+| `pub_key`         | string    |                                |
+| `styling`         | json      |                                |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
 + index on `user_id, unique: true`
 
-## `textblocks`
+## `text_blocks`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
