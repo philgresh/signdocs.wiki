@@ -62,7 +62,7 @@
 | `author_id`       | integer   | not null, indexed, foreign key |
 | `type`            | string    | not null                       | 
 | `styling`         | string    | not null                       | 
-| `body`            | string    | not null                       | 
+| `body`            | text      | not null                       | 
 | `bbox`            | string    | not null                       |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
