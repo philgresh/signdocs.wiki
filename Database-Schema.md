@@ -23,7 +23,7 @@
 
 + `file_id` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
 + index on `owner_id`
-+ index on `document_id, unique: true`
++ index on `file_id, unique: true`
   
 ## `contentfields` (polymorphic)
 | column name          | data type | details                        |
