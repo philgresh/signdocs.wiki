@@ -17,7 +17,6 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `document_id`        | integer   | not null, indexed, foreign key |
 | `contentable_id`     | integer   | not null, indexed, foreign key |
 | `contentable_type`   | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
