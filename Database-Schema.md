@@ -19,6 +19,8 @@
 | `id`                 | integer   | not null, primary key          |
 | `contentable_id`     | integer   | not null, indexed, foreign key |
 | `contentable_type`   | integer   | not null, indexed, foreign key |
+| `assignee_id`        | integer   | not null, indexed, foreign key |
+| `bbox`               | json      | not null                       |            
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -61,7 +63,6 @@
 | `type`            | string    | not null                       | 
 | `body`            | text      | not null                       | 
 | `styling`         | json      | not null                       | 
-| `bbox`            | json      | not null                       |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
