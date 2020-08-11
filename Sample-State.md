@@ -27,31 +27,37 @@
         "type": "SENTINEL-SIGNATURE",
         "assignee": 54,
         "bbox": {
-            "x0": 200,
-            "y0": 200,
-            "x1": 400,
-            "y1": 300
+          "x0": 200,
+          "y0": 200,
+          "x1": 400,
+          "y1": 300
         }
       },
       "53": {
         "type": "SENTINEL-DATE",
         "assignee": 54,
         "bbox": {
-            "x0": 200,
-            "y0": 180,
-            "x1": 400,
-            "y1": 190
+          "x0": 200,
+          "y0": 180,
+          "x1": 400,
+          "y1": 190
         }
       },
       "54": {
         "type": "SIGNATURE",
         "assignee": 234,
         "bbox": {
-            "x0": 200,
-            "y0": 410,
-            "x1": 400,
-            "y1": 510
+          "x0": 200,
+          "y0": 410,
+          "x1": 400,
+          "y1": 510
         }
+      }
+    },
+    "signatures": {
+      "54": {
+        "body": "image/png;base64,R0lGODlhEAAQAMQA...AORHHOVSKudfOulr",
+        "pubKey": "MIIEowIBAAKCAQEAsor3s+4Tw7XVuhV5yrRd"
       }
     }
   },
