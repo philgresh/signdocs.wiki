@@ -8,7 +8,7 @@ Welcome to the SignDocs wiki!
 
 + [MVP list](MVP-List)
 + [Schema](Database-Schema)
-+ [Sample Redux State](Sample-Redux-State)
++ [Sample State](Sample-State)
 + [Frontend routes and components](Frontend-Routes)
 + [Backend routes](Backend-Routes)
 
