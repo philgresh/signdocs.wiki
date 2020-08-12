@@ -92,7 +92,8 @@
         }
       }
     },
-    "textBlocks": {}
+    "textBlocks": {},
+    "documentChanges": {},
   },
   "session": {
     "currentUser": 234
