@@ -17,23 +17,25 @@
   + Signed out users/guests can view documents if owner allows 
   + Uses AWS S3
 
-### 4. Signature creation and application to documents
-  + Signed in users can comment on documents
-  + The comment count is displayed at the head of each document
-  + Uses http://pdfkit.org/
+### 4. Signature creation and 
+  + Users can create and edit their signature using a track pad/mouse, or use a selection of fonts and plain text of their name
   + Uses http://szimek.github.io/signature_pad/
 
-### 5. Drag and drop of other fields to documents
+### 5. Apply signatures to documents
+  + Signed in users can comment on documents
+  + Uses http://pdfkit.org/
+
+### 6. Drag and drop of other fields to documents
   + Signed in users can add generic fields like _text_ and _dates_ to a particular location on a document
   + Uses https://react-dnd.github.io/react-dnd/docs/backends/html5
-
-### 6. Inbox and emailing of documents to other users
-  + Users can view documents that have been assigned to them for action (e.g. signature)
-  + Uses Ruby Action Mailer
 
 ### 7. Commenting on certain lines of a document
   + Signed in users can comment on documents that they have access to
   + Users can edit/delete their own comments
   + Owners of the document can edit/delete all comments
 
-### 8. Production README
+### 8. Inbox and emailing of documents to other users
+  + Users can view documents that have been assigned to them for action (e.g. signature)
+  + Uses Ruby Action Mailer
+
+### 9. Production README
