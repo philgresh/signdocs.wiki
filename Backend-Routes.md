@@ -32,6 +32,13 @@
 + `DELETE /api/content_blocks/:id` - delete a specific `content_block`
 
 ### `signatures`
-+ `POST /api/signature_blocks` - create a new signature
-+ `GET  /api/signature_blocks/:id` - view a user's signature
-+ `PATCH /api/signature_blocks/:id` - update one of the `current_user`'s signatures
++ `GET  /api/signature_blocks/:id` - retrieve a user's signature
++ `PATCH /api/signature_blocks/:id` - update the `current_user`'s signature
+
+### `sentinel_blocks`
++ `GET  /api/sentinel_blocks/:id` - retrieve a specific `sentinel_block`
++ `PATCH /api/sentinel_blocks/:id` - update a specific `sentinel_block`
+
+### `text_blocks`
++ `GET  /api/text_blocks/:id` - retrieve a specific `text_block`
++ `PATCH /api/text_blocks/:id` - update a specific `text_block`
