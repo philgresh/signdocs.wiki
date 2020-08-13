@@ -23,11 +23,10 @@
 + `PATCH  /api/documents/:id` - make a change to a document (if the user is the document owner or an editor)
 + `DELETE /api/documents/:id` - remove a document (if the user is the document owner)
 + `GET    /api/documents/:id/final` - retrieve a finalized (flattened) version of the document
++ `POST   /api/documents/:id/final` - generate a finalized (flattened) version of the document
 
 ### `content_blocks`
-+ `GET    /api/documents/:document_id/content_fields` - retrieve all `content_fields` associated with a `document`
-+ `POST   /api/documents/:document_id/content_fields` - attach a new `content_field` associated with a `document`
-+ `GET    /api/content_fields/:id` - retrieve a specific `content_block`
++ `POST   /api/content_fields/:id` - create a new `content_block`
 + `PATCH  /api/content_fields/:id` - update a specific `content_block`
 + `DELETE /api/content_fields/:id` - delete a specific `content_block`
 
