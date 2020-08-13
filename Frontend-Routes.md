@@ -3,22 +3,37 @@ Our components are organized as follows:
 + `Root`
   + `App`
     + `NavBar`
-    + (main component goes here)
+    + (_main component goes here_)
     + `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
-  + `Splash`
-+ `/login`
+  + `Splash` (not signed in)
+  + `Home`   (signed in)
++ `/signin`
   + `SessionForm`
 + `/signup`
   + `SessionForm`
++ `/documents/`
+  + `DocsIndexContainer`
+    + `DocsIndex`
+      + `DocsIndexItem`
++ `/documents/new`
+  + `DocForm`
++ `/documents/:docId`
+  + `DocShowContainer`
+    + `DocShow`
++ `/documents/:docId/edit`
+  + `DocShowContainer`
+    + `DocForm`
++ `/users/`
+  + `UsersIndexContainer`
+    + `UsersIndex`
+      + `UsersIndexItem`
 + `/users/:userId`
-  + `ProfileComponent`
-+ `/doc/new`
-  + `DocForm`
-+ `/doc/:docId`
-  + `DocShow`
-+ `/doc/:docId/edit`
-  + `DocForm`
+  + `UserShowContainer`
+    + `UserShow`
++ `/profile`
+  + `ProfileContainer`
+    + `ProfileForm`
