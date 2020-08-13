@@ -25,11 +25,11 @@
 + `GET    /api/documents/:id/final` - retrieve a finalized (flattened) version of the document
 
 ### `content_blocks`
-+ `GET    /api/documents/:document_id/content_blocks` - retrieve all `content_blocks` associated with a `document`
-+ `POST   /api/documents/:document_id/content_blocks` - attach a new `content_blocks` associated with a `document`
-+ `GET    /api/content_blocks/:id` - retrieve a specific `content_block`
-+ `PATCH  /api/content_blocks/:id` - update a specific `content_block`
-+ `DELETE /api/content_blocks/:id` - delete a specific `content_block`
++ `GET    /api/documents/:document_id/content_fields` - retrieve all `content_fields` associated with a `document`
++ `POST   /api/documents/:document_id/content_fields` - attach a new `content_field` associated with a `document`
++ `GET    /api/content_fields/:id` - retrieve a specific `content_block`
++ `PATCH  /api/content_fields/:id` - update a specific `content_block`
++ `DELETE /api/content_fields/:id` - delete a specific `content_block`
 
 ### `signatures`
 + `GET  /api/signature_blocks/:id` - retrieve a user's signature
