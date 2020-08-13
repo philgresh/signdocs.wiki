@@ -17,7 +17,7 @@
   + Signed out users/guests can view documents if owner allows 
   + Uses AWS S3
 
-### 4. Signature creation and 
+### 4. Signature creation 
   + Users can create and edit their signature using a track pad/mouse, or use a selection of fonts and plain text of their name
   + Uses http://szimek.github.io/signature_pad/
 
