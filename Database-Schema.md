@@ -1,7 +1,7 @@
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
+| `id`              | uuid      | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -14,24 +14,24 @@
 ## `documents`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `file_id`         | integer   | not null, indexed, foreign key |
-| `owner_id`        | integer   | not null, indexed, foreign key |  
+| `id`              | uuid      | not null, primary key          |
+| `owner_id`        | uuid      | not null, indexed, foreign key |  
 | `editor_ids`      | array     | indexed, foreign key           |
+| `title`           | string    | not null                       |
+| `description`     | text      |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `file_id` references an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) document stored on AWS S3
++ has one reference to an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) file stored on AWS S3
 + `owner_id` and `editor_ids` reference `users`
 + index on `owner_id`
-+ index on `file_id, unique: true`
 + index on `editor_ids using 'gin'`
   
 ## `content_fields` (polymorphic)
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `document_id`        | integer   | not null, indexed, foreign key |
+| `document_id`        | uuid      | not null, indexed, foreign key |
 | `contentable_id`     | integer   | not null, indexed, foreign key |
 | `contentable_type`   | integer   | not null, indexed, foreign key |
 | `assignee_id`        | integer   | not null, indexed, foreign key |
@@ -50,7 +50,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `user_id`         | uuid      | not null, indexed, foreign key |
 | `type`            | string    | not null                       | 
 | `placeholder`     | text      | not null                       | 
 | `created_at`      | datetime  | not null                       |
@@ -63,7 +63,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `user_id`         | uuid      | not null, indexed, foreign key |
 | `body`            | string    | not null                       | 
 | `pub_key`         | string    |                                |
 | `styling`         | json      |                                |           
@@ -77,7 +77,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `user_id`         | uuid      | not null, indexed, foreign key |
 | `type`            | string    | not null                       | 
 | `body`            | text      | not null                       | 
 | `styling`         | json      |                                | 
