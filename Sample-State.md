@@ -67,7 +67,7 @@
         }
       }
     },
-    "sentinel_blocks": {
+    "sentinelBlocks": {
       "34": {
         "id": 34,
         "user_id": "aac10d6e",
