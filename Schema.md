@@ -16,17 +16,26 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | uuid      | not null, primary key          |
 | `owner_id`        | uuid      | not null, indexed, foreign key |  
-| `editor_ids`      | array     | indexed, foreign key           |
 | `title`           | string    | not null                       |
 | `description`     | text      |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + has one reference to an [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) file stored on AWS S3
-+ `owner_id` and `editor_ids` reference `users`
++ `owner_id` reference `users`
 + index on `owner_id`
-+ index on `editor_ids using 'gin'`
-  
+
+## `document_editors` (join table)
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | uuid      | not null, indexed, foreign key |  
+| `document_id`     | uuid      | not null, indexed, foreign key |
+
++ `user_id` reference `users`
++ `document_id` reference `documents`
++ index on `user_id` and `document_id`
+
 ## `content_fields` (polymorphic)
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -51,7 +60,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | uuid      | not null, indexed, foreign key |
-| `type`            | string    | not null                       | 
+| `block_type`      | string    | not null                       | 
 | `placeholder`     | text      | not null                       | 
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
