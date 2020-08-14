@@ -32,8 +32,8 @@
 | `user_id`         | uuid      | not null, indexed, foreign key |  
 | `document_id`     | uuid      | not null, indexed, foreign key |
 
-+ `user_id` reference `users`
-+ `document_id` reference `documents`
++ `user_id` references `users`
++ `document_id` references `documents`
 + index on `user_id` and `document_id`
 
 ## `content_fields` (polymorphic)
