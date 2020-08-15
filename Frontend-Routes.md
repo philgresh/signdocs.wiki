@@ -12,9 +12,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `Splash` (not signed in)
   + `Home`   (signed in)
 + `/signin`
-  + `SessionForm`
+  + `SigninFormContainer`
+    + `SessionForm`
 + `/signup`
-  + `SessionForm`
+  + `SignupFormContainer`
+    + `SessionForm`
 + `/documents/`
   + `DocsIndexContainer`
     + `DocsIndex`
