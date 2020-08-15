@@ -95,7 +95,7 @@
     "textBlocks": {}
   },
   "session": {
-    "currentUser": "aac10d6e"
+    "id": "aac10d6e"
   },
   "ui": {
     "modalOpen": true
