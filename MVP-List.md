@@ -5,7 +5,7 @@
 ### 1. Hosting on Heroku (8/18/20)
   + [Live site](https://signdocs.herokuapp.com)
 
-### 2. New account creation, signin, and guest/demo signin (2 days)
+### 2. New account creation, signin, and guest/demo signin (2 days 8/18/20)
   + Users can sign up, signin, sign out
   + Users can use a demo signin to try the site
   + Users can't use certain features without signing in
