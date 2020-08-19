@@ -14,7 +14,7 @@
   + Signed in users can create documents
   + Users can view a list of documents
   + Signed in users can edit their own existing documents
-  + Signed out users/guests can view documents if owner allows 
+  + Signed out users/guests can view files if owner allows 
   + Uses AWS S3
 
 ### 4. Signature creation (1 day)
