@@ -31,8 +31,8 @@
 + `DELETE /api/content_fields/:id` - delete a specific `content_block`
 
 ### `signatures`
-+ `GET  /api/signature_blocks/:id` - retrieve a user's signature
-+ `PATCH /api/signature_blocks/:id` - update the `current_user`'s signature
++ `GET  /api/signature_blocks/:userId` - retrieve a user's signature
++ `PATCH /api/signature_blocks/:userId` - update the `current_user`'s signature
 
 ### `sentinel_blocks`
 + `GET  /api/sentinel_blocks/:id` - retrieve a specific `sentinel_block`
