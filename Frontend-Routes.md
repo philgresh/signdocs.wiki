@@ -22,12 +22,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `DocsIndex`
       + `DocsIndexItem`
 + `/documents/new`
-  + `DocForm`
+  + `CreateDocContainer`
+    + `DocForm`
 + `/documents/:docId`
-  + `DocShowContainer`
+  + `ShowDocContainer`
     + `DocShow`
 + `/documents/:docId/edit`
-  + `DocShowContainer`
+  + `EditDocContainer`
     + `DocForm`
 + `/users/`
   + `UsersIndexContainer`
