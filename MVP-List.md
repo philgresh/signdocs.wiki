@@ -10,14 +10,14 @@
   + Users can use a demo signin to try the site
   + Users can't use certain features without signing in
 
-### 3. Document upload, storage, and download (2 days)
+### 3. Document upload, storage, and download (2 days 8/21/20)
   + Signed in users can create documents
   + Users can view a list of documents
   + Signed in users can edit their own existing documents
   + Signed out users/guests can view files if owner allows 
   + Uses AWS S3
 
-### 4. Signature creation (1 day)
+### 4. Signature creation (2 days)
   + Users can create and edit their signature using a track pad/mouse, or use a selection of fonts and plain text of their name
   + Uses http://szimek.github.io/signature_pad/
 
