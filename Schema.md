@@ -69,15 +69,15 @@
 + index on `user_id`
 
 ## `signature_blocks`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | uuid      | not null, indexed, foreign key |
-| `body`            | string    | not null                       | 
-| `pub_key`         | string    |                                |
-| `styling`         | json      |                                |           
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | uuid      | not null, primary key          |
+| `user_id`            | uuid      | not null, indexed, foreign key |
+| `pub_key`            | string    |                                | 
+| `pub_key_fingerprint`| string    |                                |
+| `styling`            | json      |                                |           
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`  
 + index on `user_id, unique: true`
