@@ -39,5 +39,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `UserShow`
 + `/profile`
   + `ProfileContainer`
-    + `ProfileForm`
-    + `SignatureForm`
+    + `Profile`
+      + `FontFamilySelection`
+      + `SigPad`
