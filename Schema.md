@@ -45,7 +45,7 @@
 | `contentable_id`     | integer   | not null, indexed, foreign key |
 | `contentable_type`   | integer   | not null, indexed, foreign key |
 | `assignee_id`        | integer   | not null, indexed, foreign key |
-| `bbox`               | json      | not null <br /> <table>  <thead>  <tr> <th>key</th>  <th>value</th>  </tr>  </thead>  <tbody>  <tr>  <td>x</td>  <td>decimal percent of page from top</td>  </tr>  <tr>  <td>y</td>  <td>decimal percent of page from left</td>  </tr>  <tr>  <td>width</td>  <td>decimal ratio of width to page width</td>  </tr>  <tr>  <td>aspectRatio</td>  <td>decimal ratio of width to height</td>  </tr> <tr>  <td>page</td>  <td>page of the document (1-based index)</td>  </tr> </tbody>  </table>|
+| `bbox`               | json      | not null <br /> <table>  <thead>  <tr> <th>key</th>  <th>value</th>  </tr>  </thead>  <tbody>  <tr>  <td>x</td>  <td>decimal percent of page from left</td>  </tr>  <tr>  <td>y</td>  <td>decimal percent of page from top</td>  </tr>  <tr>  <td>width</td>  <td>decimal ratio of width to page width</td>  </tr>  <tr>  <td>aspectRatio</td>  <td>decimal ratio of width to height</td>  </tr> <tr>  <td>page</td>  <td>page of the document (1-based index)</td>  </tr> </tbody>  </table>|
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
