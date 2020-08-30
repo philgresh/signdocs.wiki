@@ -21,12 +21,12 @@
   + Users can create and edit their signature using a track pad/mouse, or use a selection of fonts and plain text of their name
   + Uses http://szimek.github.io/signature_pad/
 
-### 5. Apply signatures to documents (2 days)
+### 5. Drag and drop of other fields to documents (2 days)
+  + Document owners can add fillable fields like _text_ and _dates_ to a particular location on a document
+
+### 6. Apply signatures to documents (2 days)
   + Users can place their signature on prepared documents
   + Uses [React-PDF](https://github.com/wojtekmaj/react-pdf) and [React DnD](https://react-dnd.github.io/react-dnd/about)
-
-### 6. Drag and drop of other fields to documents (2 days)
-  + Document owners can add fillable fields like _text_ and _dates_ to a particular location on a document
 
 ### 7. Commenting on certain lines of a document (1 day)
   + Signed in users can comment on documents that they have access to
